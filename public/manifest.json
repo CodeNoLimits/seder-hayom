@@ -1,0 +1,17 @@
+{
+  "name": "Seder Hayom · סדר היום",
+  "short_name": "Seder Hayom",
+  "description": "Étude juive quotidienne, 100 bénédictions, Siddour Edot HaMizrach et Zmanim en direct.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F8F5",
+  "theme_color": "#1B3B2B",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
