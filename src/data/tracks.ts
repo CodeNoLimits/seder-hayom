@@ -85,7 +85,7 @@ export const STUDY_TRACKS: StudyTrack[] = [
     titleFr: 'Mishlei',
     titleHe: 'משלי',
     subtitleFr: 'Trois versets de sagesse du roi Salomon',
-    subtitleHe: 'פסוקי חכמה יומיים מספר משלי',
+    subtitleHe: 'פסוקי חוכמה יומיים מספר משלי',
     minutes: 3,
     category: 'tanakh',
     accentBg: 'rgba(65, 110, 90, 0.12)',
